@@ -1,0 +1,42 @@
+# Python cache and virtual environmen
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.toml
+
+
+
+# Model weights, checkpoints, and output files
+
+
+# Dataset and large files
+# *.csv
+
+# Jupyter notebooks checkpoints/outputs
+# *.ipynb
+*.pth
+
+# Images and results
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tiff
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# Git config
+.gitconfig
+
+
